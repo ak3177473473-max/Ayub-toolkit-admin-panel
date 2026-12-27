@@ -1418,7 +1418,7 @@ function buildToolbars(){
   }
   const title=$("currentPageTitle");
   if(title&&!$("enhAdminThemeBtn")){
-    const bar=document.createElement("div");bar.className="enh-toolbar";
+    const bar=document.createElement("div");bar.className="enh-toolbar";bar.id="enhAdminThemeBtn";
     bar.innerHTML='<span>Theme:</span><button class="btn btn-outline" data-ath="light">Light</button><button class="btn btn-outline" data-ath="dark">Dark</button><button class="btn btn-outline" data-ath="auto">Auto</button>';
     title.parentElement.after(bar);
     bar.querySelectorAll("[data-ath]").forEach(b=>b.onclick=()=>{applyAdminTheme(b.getAttribute("data-ath"));renderCharts();});
